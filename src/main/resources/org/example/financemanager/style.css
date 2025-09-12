@@ -1,0 +1,16 @@
+#login_btn {
+    -fx-background-color: #1abc9c;
+    -fx-background-radius: 30;
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-padding: 10 25;
+    -fx-effect: dropshadow(one-pass-box, rgba(0,0,0,0.15), 4, 0, 0, 2);
+}
+
+#login_btn:hover {
+    -fx-background-color: #117e68;
+    -fx-font-size: 18px;
+    
+}
